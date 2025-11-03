@@ -1,0 +1,5 @@
+{
+  "name": "Agri-Intelligence Bot",
+  "description": "An intelligent chatbot providing crop yield predictions, waste analysis, and valorization insights for sustainable agriculture. Built with React and Gemini.",
+  "requestFramePermissions": []
+}

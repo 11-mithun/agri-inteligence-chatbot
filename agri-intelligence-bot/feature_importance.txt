@@ -1,0 +1,98 @@
+Feature	Importance
+Yield	4222
+Annual_Rainfall	2558
+Area	2485
+Pesticide	1632
+Fertilizer	1416
+Year	1134
+State_Name_Tamil Nadu	370
+Crop_Coconut 	172
+Season_Whole Year 	160
+State_Name_Uttar Pradesh	118
+Season_Rabi       	100
+Crop_Sugarcane	95
+Crop_Rice	64
+Season_Winter     	59
+Season_Kharif     	57
+State_Name_West Bengal	57
+State_Name_Kerala	35
+State_Name_Karnataka	34
+Crop_Black pepper	29
+State_Name_Haryana	23
+Crop_Groundnut	22
+Crop_Wheat	21
+Crop_Tapioca	20
+Crop_Potato	18
+Crop_Jowar	17
+State_Name_Mizoram	15
+State_Name_Chhattisgarh	13
+State_Name_Maharashtra	12
+Crop_Urad	8
+State_Name_Punjab	6
+Crop_Guar seed	6
+State_Name_Madhya Pradesh	4
+Crop_Cashewnut	3
+State_Name_Gujarat	3
+State_Name_Bihar	3
+Crop_Cotton(lint)	2
+Crop_Cardamom	2
+Crop_Jute	1
+Crop_Soyabean	1
+Crop_Maize	1
+Crop_Moong(Green Gram)	1
+State_Name_Andhra Pradesh	1
+Crop_Onion	0
+Crop_Other  Rabi pulses	0
+Crop_Niger seed	0
+Crop_Moth	0
+Crop_Mesta	0
+Crop_Oilseeds total	0
+Crop_Gram	0
+Crop_Arhar/Tur	0
+Crop_Barley	0
+Crop_Banana	0
+Crop_Castor seed	0
+Crop_Bajra	0
+Crop_Arecanut	0
+Crop_Masoor	0
+Crop_Linseed	0
+Crop_Horse-gram	0
+Crop_Khesari	0
+Crop_Coriander	0
+Crop_Cowpea(Lobia)	0
+Crop_Dry chillies	0
+Crop_Garlic	0
+Crop_Ginger	0
+Crop_Peas & beans (Pulses)	0
+State_Name_Assam	0
+State_Name_Arunachal Pradesh	0
+Season_Summer     	0
+Season_Autumn     	0
+Crop_Turmeric	0
+Crop_Tobacco	0
+Crop_other oilseeds	0
+Crop_Other Kharif pulses	0
+Crop_Rapeseed &Mustard	0
+Crop_Ragi	0
+Crop_Safflower	0
+Crop_Sannhamp	0
+Crop_Small millets	0
+Crop_Sesamum	0
+Crop_Sunflower	0
+Crop_Sweet potato	0
+Crop_Other Summer Pulses	0
+Crop_Other Cereals	0
+State_Name_Manipur	0
+State_Name_Delhi	0
+State_Name_Goa	0
+State_Name_Himachal Pradesh	0
+State_Name_Jammu and Kashmir	0
+State_Name_Jharkhand	0
+State_Name_Nagaland	0
+State_Name_Meghalaya	0
+State_Name_Tripura	0
+State_Name_Sikkim	0
+State_Name_Odisha	0
+State_Name_Telangana	0
+State_Name_Puducherry	0
+State_Name_Uttarakhand	0

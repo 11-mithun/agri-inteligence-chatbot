@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF--8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Agri-Intelligence Bot</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --primary-color: #0077b6;
+        --secondary-color: #00b4d8;
+        --background-start: #ade8f4;
+        --background-end: #d1b3ff;
+        --accent-color: #ff6f61;
+        --dark-text-color: #1e293b;
+        --light-text-color: #f8fafc;
+        --border-color: #cbd5e1;
+        --primary-glow: 0 0 12px rgba(0, 119, 182, 0.6);
+        --accent-glow: 0 0 12px rgba(255, 111, 97, 0.7);
+      }
+      body {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        background: linear-gradient(135deg, var(--background-start), var(--background-end));
+        background-attachment: fixed;
+      }
+      button, a, input, select {
+        transition: all 0.2s ease-in-out;
+      }
+       .glow-on-hover:hover:not(:disabled) {
+        box-shadow: var(--primary-glow);
+        transform: translateY(-2px);
+      }
+      .accent-glow-on-hover:hover:not(:disabled) {
+         box-shadow: var(--accent-glow);
+         transform: translateY(-2px);
+      }
+      .glass-effect {
+        background: rgba(255, 255, 255, 0.6);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.3);
+      }
+    </style>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'primary': 'var(--primary-color)',
+              'secondary': 'var(--secondary-color)',
+              'accent': 'var(--accent-color)',
+              'dark-text': 'var(--dark-text-color)',
+              'light-text': 'var(--light-text-color)',
+              'border-color': 'var(--border-color)',
+            },
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              mono: ['Roboto Mono', 'monospace'],
+            },
+            boxShadow: {
+              'primary-glow': 'var(--primary-glow)',
+              'accent-glow': 'var(--accent-glow)',
+            }
+          }
+        }
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "recharts": "https://aistudiocdn.com/recharts@^3.3.0",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.25.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-background font-sans text-base">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
